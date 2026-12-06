@@ -53,5 +53,6 @@ Fictional data, a stub model, no API key, everything on `127.0.0.1`. You need Do
 | [scheff-intake](https://github.com/scheff-of-staff/scheff-intake) | Inbound mail gateway: reads mail (Gmail, read-only) and routes each message to the right package. |
 | [scheff-forager](https://github.com/scheff-of-staff/scheff-forager) | Gathers evidence for research: finds, fetches, extracts and scores sources. |
 | [scheff-runner](https://github.com/scheff-of-staff/scheff-runner) | Runs research projects: evidence in, a cited, reviewed report out. |
+| [scheff-secrets](https://github.com/scheff-of-staff/scheff-secrets) | Keeps the hub's secrets encrypted on the server, with a recovery key you hold; no value is ever printed. |
 
 Apache-2.0. Early days: one maintainer, a working system, and lots on the [roadmap](https://github.com/scheff-of-staff/scheff-of-staff/blob/main/docs/roadmap.md). Issues and ideas are welcome.
